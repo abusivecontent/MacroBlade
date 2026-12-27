@@ -1,8 +1,8 @@
-# MacroBlade
+# MacroBlade · Macro pour Blade Ball sur Roblox
 
 Made by KS & ConanHunt
 
-MacroBlade est une application Windows x64 qui répète une touche au clavier lorsque le lecteur Roblox est au premier plan. L’interface en français permet de régler la cadence, les raccourcis et les profils. Le programme fonctionne hors ligne, sans compte, publicité, télémétrie ni identifiant matériel.
+MacroBlade est une macro clavier pour **Blade Ball sur Roblox**, disponible sur Windows x64. Elle répète la touche choisie quand le lecteur Roblox est au premier plan. Elle ne vérifie pas quel jeu Roblox est ouvert. L’interface en français permet de régler la cadence, les raccourcis et les profils. Le programme fonctionne hors ligne, sans compte, publicité, télémétrie ni identifiant matériel.
 
 ![Interface de MacroBlade](https://raw.githubusercontent.com/abusivecontent/MacroBlade/main/apercu.png)
 
