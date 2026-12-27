@@ -8,15 +8,15 @@ MacroBlade est une macro clavier pour **Blade Ball sur Roblox**, disponible sur 
 
 ![Interface de MacroBlade](https://raw.githubusercontent.com/abusivecontent/MacroBlade/main/apercu.png)
 
-## Essayer la version de test
+## Télécharger la version stable
 
-Télécharge le ZIP Windows depuis les [versions officielles](https://github.com/abusivecontent/MacroBlade/releases). Compare son empreinte SHA-256 avec celle de la version publiée avant de décompresser l’archive. Dans PowerShell, depuis le dossier du téléchargement, lance par exemple cette commande pour la version 0.2.2.
+Télécharge le ZIP Windows depuis les [versions officielles](https://github.com/abusivecontent/MacroBlade/releases/latest). Compare son empreinte SHA-256 avec celle de la version publiée avant de décompresser l’archive. Dans PowerShell, depuis le dossier du téléchargement, lance par exemple cette commande pour la version 0.2.2.
 
 ```powershell
 Get-FileHash .\MacroBlade-0.2.2-win64.zip -Algorithm SHA256
 ```
 
-L’exécutable de test est non signé. Lance `ks.exe` sans droits administrateur. Si Windows le bloque, garde les protections activées.
+L’exécutable est non signé. Lance `ks.exe` sans droits administrateur. Si Windows le bloque, garde les protections activées.
 
 - **F8** arrête le moteur et ferme l’application. **F4** réduit ou restaure la fenêtre par défaut.
 - En mode **Maintenir**, garde le bouton 5 de la souris enfoncé pour répéter E avec les réglages par défaut. Relâche-le pour arrêter.
